@@ -40,6 +40,15 @@ Output: *.jar, *.war, *.ear
 
 = "Hello World" example in Detail
 
+image::https://github.com/StefanSchade/Java-Core-JVM-Basics/blob/master/images/HelloWorld.JPG[]
+
+
 * generate source file "HelloWorld.java" with a main routine
 * compile: `javac HelloWorld.java`
+* run: `java Helloworld`
+
+Now create a JAR containing HelloWorld
+
+* create jar: jar cf helloworld.jar HelloWorld.class
+* run jar: java -classpath helloworld.jar HelloWorld
 
