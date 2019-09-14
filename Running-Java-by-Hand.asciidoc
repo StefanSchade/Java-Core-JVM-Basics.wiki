@@ -1,9 +1,10 @@
 Normally the IDE masks a lot of what's going on, so here is an "hello world" kind of run through the compile process of a java program.
 
-= Prerqequ
+= Prerequisites
 
+= Compile Process in Theory
 
-= Compile Process
+== Step 1: Compile 
 
 Input: Source files in a variety of languages
 
@@ -12,13 +13,33 @@ Input: Source files in a variety of languages
 * Scala (.scala)
 * Kotlin (.kt)
 
-Output: 
+Output: Platform independend bytecode
 
-* Class files aka bytecode (.class)
+* Class files (.class)
 
 These classfiles can run on the Java Runtime environment or be packaged into libraries
 
-= bytecode
+== Step 2: Packagage
 
-= bytecode
+Input: many .class files that make up one application (many might mean: thousands)
+
+Process: Combine files into a single file using ZIP Compression
+
+Output: *.jar, *.war, *.ear
+
+[%header,cols=3*]
+|======
+|File Ext:  | Name:                    | contains:  
+|*.jar      | Java Archive             | ZIP file containig class files, typically not a complete application
+|*.war      | Web Application Archive  | can include other jar files, webresources, and more, complete web application    
+|*.ear      | Enterprise Archive       | contains one or more war files meant to be deployed to an application server (Tomcat, Webboss, Websphere)
+|FAT JAR    | aka. Uber JAR            | executable jar that contains all dependencies including embeded application server, used by Spring
+|Docker Container   |                  | Image contains Runtime Environment, JVM, Java Package (Fat Jar) deployment entity    
+|======
+
+
+= "Hello World" example in Detail
+
+* generate source file "HelloWorld.java" with a main routine
+* compile: `javac HelloWorld.java`
 
