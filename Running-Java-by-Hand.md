@@ -14,7 +14,7 @@ Input: Source files in a variety of languages
 
 Output: 
 
-* Class files (.class)
+* Class files aka bytecode (.class)
 
 These classfiles can run on the Java Runtime environment or be packaged into libraries
 
