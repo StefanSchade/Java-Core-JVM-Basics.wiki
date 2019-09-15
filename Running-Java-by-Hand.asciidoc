@@ -40,6 +40,18 @@ These classfiles can run on the Java Runtime environment or be packaged into lib
 |Docker Container   |                  | Image contains Runtime Environment, JVM, Java Package (Fat Jar) deployment entity    
 |======
 
+== Step 3: Run 
+
+**Input:** Bytecode as class file, of forms
+
+* Classfiles (.class)
+* Jar (.jar)
+
+**Processing:** java
+
+* necessary class files and JARs must be in classpath (either specified as environment variable or comandline argument)
+* main class must be called explicitly
+
 = "Hello World" example in Detail
 
 image::https://github.com/StefanSchade/Java-Core-JVM-Basics/blob/master/images/HelloWorld.JPG[]
