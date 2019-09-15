@@ -6,14 +6,16 @@ Normally the IDE masks a lot of what's going on, so here is an "hello world" kin
 
 == Step 1: Compile 
 
-Input: Source files in a variety of languages
+**Input:** Source files in a variety of languages
 
 * Java (.java)
 * Groovy (.groovy)
 * Scala (.scala)
 * Kotlin (.kt)
 
-Output: Platform independend bytecode
+**Processing:** javac Compile source to bytecode
+
+**Output:** Platform independend bytecode
 
 * Class files (.class)
 
@@ -21,12 +23,13 @@ These classfiles can run on the Java Runtime environment or be packaged into lib
 
 == Step 2: Packagage
 
-Input: many .class files that make up one application (many might mean: thousands)
+**Input:** many .class files that make up one application (many might mean: thousands)
 
-Process: Combine files into a single file using ZIP Compression
+**Processing:** Combine files into a single file using ZIP Compression
 
-Output: *.jar, *.war, *.ear
+**Output:** *.jar, *.war, *.ear
 
+. Overview over Java archive types
 [%header,cols=3*]
 |======
 |File Ext:  | Name:                    | contains:  
@@ -36,7 +39,6 @@ Output: *.jar, *.war, *.ear
 |FAT JAR    | aka. Uber JAR            | executable jar that contains all dependencies including embeded application server, used by Spring
 |Docker Container   |                  | Image contains Runtime Environment, JVM, Java Package (Fat Jar) deployment entity    
 |======
-
 
 = "Hello World" example in Detail
 
