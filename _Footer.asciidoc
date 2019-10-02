@@ -1,0 +1,6 @@
+== Sources
+
+https://www.genuinecoder.com/convert-java-jar-to-exe/[Windows exe with Launch4J] (https://www.genuinecoder.com/[GenueCoder])
+
+
+https://www.youtube.com/watch?v=-vizTDSz8NU
