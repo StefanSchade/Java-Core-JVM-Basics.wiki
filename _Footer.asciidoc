@@ -1,5 +1,8 @@
 == Sources
 
+* Java Memory Management, https://www.youtube.com/watch?v=ckYwv4_Qtmo[Part 1] &  https://www.youtube.com/watch?v=7IkpIQc8OCw[Part 2] (https://www.youtube.com/user/VPPChesterwood[
+Virtual Pair Programmers]) 
+
 https://www.genuinecoder.com/convert-java-jar-to-exe/[Windows exe with Launch4J] (https://www.genuinecoder.com/[GenueCoder])
 
 
