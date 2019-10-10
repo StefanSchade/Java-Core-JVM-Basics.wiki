@@ -1,5 +1,12 @@
 == Sources
 
+* https://www.youtube.com/watch?v=Z4hMFBvCDV4[Java Memory Model in 10 minutes]
+
+* https://www.youtube.com/watch?v=2AZ0KKeXJSo[https://www.youtube.com/watch?v=2AZ0KKeXJSo]
+
+* https://www.youtube.com/watch?v=UnaNQgzw4zY&t=2s[Garbage collection in Java, with Animation and discussion of G1 GC
+] ()
+
 * Java Memory Management, https://www.youtube.com/watch?v=ckYwv4_Qtmo[Part 1] &  https://www.youtube.com/watch?v=7IkpIQc8OCw[Part 2] (https://www.youtube.com/user/VPPChesterwood[
 Virtual Pair Programmers]) 
 
